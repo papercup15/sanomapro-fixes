@@ -8,3 +8,11 @@ or just dont use the font its up to you
 i dont know what browsers it supports or doesnt
 
 ## if you find a place that isnt modded make an issue
+
+![dashboard](screenshots/dashboard.png)
+
+![theory](screenshots/theory.png)
+
+![exercises](screenshots/exercises.png)
+
+![task](screenshots/task.png)
