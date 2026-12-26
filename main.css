@@ -127,7 +127,7 @@ div.subchapters__content {
     border: 3px solid var(--colour-theme, var(--accentcolor3)) !important;
 }
 
-span.kampus-btn {
+span.kampus-btn:hover {
     background-color: var(--bgcolor1) !important;
 }
 
