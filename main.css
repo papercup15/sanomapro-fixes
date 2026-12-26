@@ -91,6 +91,16 @@ kampus-widget {
     background-color: var(--bgcolor2) !important;
 }
 
+div.code-input__key {
+    background-color: var(--bgcolor1) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+button.flash-card__flip-button > span {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
 tr.kampus-header-row {
     background-color: var(--bgcolor2) !important;
     outline: 1px solid var(--colour-theme, var(--accentcolor3)) !important;
@@ -127,10 +137,6 @@ div.subchapters__content {
     border: 3px solid var(--colour-theme, var(--accentcolor3)) !important;
 }
 
-span.kampus-btn:hover {
-    background-color: var(--bgcolor1) !important;
-}
-
 div.chapter-view__background {
     mask-image: none !important;
 }
@@ -145,7 +151,8 @@ div.container__gap::before {
     border-color: var(--colour-theme, var(--accentcolor3)) !important;
 }
 
-div.flash-card__front {
+div.flash-card__front,
+div.flash-card__back {
     background-color: var(--bgcolor2) !important;
     border: 2px solid var(--colour-theme, var(--accentcolor3));
 }
@@ -272,6 +279,21 @@ button.side-panel__close span,
 div.ql-toolbar button span {
     background-color: var(--colour-theme, var(--accentcolor3)) !important;
 }
+
+button.flash-cards__pagination__button,
+button.flash-cards__pagination__button::before {
+    background-image: none !important;
+}
+
+button.flash-cards__pagination__button--number {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+button.flash-cards__pagination__button--number.flash-cards__pagination__button--selected {
+    background-color: var(--colour-theme, var(--accentcolor3)) !important;
+}
+
 
 a.eb-hint span{
     background-color: var(--textcolor1) !important;
@@ -635,7 +657,27 @@ button.filters__publisherFeed__button span {
     background-color: var(--bgcolor2) !important;
 }
 
+span.kampus-btn {
+    background-color: var(--bgcolor2) !important;
+}
+
 /*hover rules-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+span.kampus-btn {
+    position: relative !important;
+}
+
+span.kampus-btn::after {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    background-color: transparent !important;
+    pointer-events: none !important;
+}
+
+span.kampus-btn:hover::after {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
 div.tools button:hover,
 div.toggle-components button:hover,
 li.breadcrumb:hover,
@@ -648,7 +690,9 @@ div.side-panel li button:hover,
 div.subchapters__content a:hover,
 div.ql-toolbar button:hover,
 a#instructions-button:hover,
-button#user-info-menu-button:hover {
+button#user-info-menu-button:hover,
+button.filters-toggle span:hover,
+button.flash-card__flip-button > span:hover {
     background-color: var(--bgcolor1) !important;
 }
 
