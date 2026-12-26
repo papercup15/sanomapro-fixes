@@ -1,0 +1,28 @@
+{
+    "manifest_version": 3,
+    "name": "sanomapro fixes",
+    "version": "1.0",
+    "description": "pretteh website",
+
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.sanomapro.fi/*"
+            ],
+            "css": ["main.css"],
+            "all_frames": true
+        }
+    ],
+
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "Jura-VariableFont_wght.ttf",
+                "purple-bg.png"
+            ],
+            "matches": [
+                "*://*.sanomapro.fi/*"
+            ]
+        }
+    ]
+}

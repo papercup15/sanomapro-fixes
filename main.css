@@ -1,0 +1,883 @@
+
+:root {
+    --bgcolor1: #1f1e20;
+    --bgcolor2: #181719;
+    --bgcolor3: #111012;
+    --accentcolor1: #c79bed;
+    --accentcolor2: #9668c1;
+    --accentcolor3: #643695;
+    --textcolor1: #f0ffff;
+    --textcolor2: #c8d4d4;
+    --buttoncolor: none;
+}
+
+/*download font--------------------------------------------------------------------------------------------------------------------------------------------*/
+@font-face {
+    font-family: "jura";
+    src: local("Jura"), url("Jura-VariableFont_wght.ttf") format("truetype");
+    font-weight: 400 700;
+    font-style: normal;
+}
+
+* {
+    font-family: "jura", sans-serif !important;
+}
+
+* {
+    caret-color: var(--accentcolor1) !important;
+}
+
+span.mq-cursor {
+    border-left: 1px solid var(--accentcolor1) !important;
+}
+
+/*background colors--------------------------------------------------------------------------------------------------------------------------------------*/
+* {
+    border-color: var(--colour-theme, var(--accentcolor3)) !important;
+    border-width: 2px !important;
+}
+
+main,
+section,
+div.tab-content-container,
+div.feed-item,
+div.content-navigation-container,
+div.toggle-components,
+button#menu-panel,
+mat-sidenav-container,
+div#main-content.module-content-container,
+div.module-content-new,
+div.module-content-documents,
+div.mat-drawer-inner-container,
+div.rich-text-editor,
+div.abitti-editor-container,
+div.math-editor div,
+div.math-editor textarea,
+div.exercise-buttons span,
+nav#method-navigation.header,
+div.eb-connection-item.list-items,
+eb-cloze-edit,
+eb-cloze-edit textarea,
+eb-popover,
+app-module-content-extras,
+div.presentation-footer__actions,
+div.module-wrapper,
+a.mat-ripple.content-item.content-item--interactive.ng-star-inserted,
+div.assignment-view__header,
+div.model-answer,
+footer,
+div#loginBaseLogo,
+app-blended-subchapter-view,
+div.extra-material__content,
+div.toc-heading,
+div.chapter-view,
+div.chapter-view__background,
+app-blended-chapter-view,
+div.navigation-container,
+div.subchapter-card__content,
+div.splash-summary,
+.mat-expansion-panel,
+div.splash-infobox,
+ng-component,
+div.startpage-container__group,
+div.startpage-container__group-intro,
+div.startpage-container__content,
+div.startpage-container,
+kampus-modal,
+div.readspeaker-buttons,
+div.select,
+div.sticky-header,
+app-content-feed-container,
+kampus-widget {
+    background-color: var(--bgcolor2) !important;
+}
+
+tr.kampus-header-row {
+    background-color: var(--bgcolor2) !important;
+    outline: 1px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+tr.kampus-row {
+    background-color: var(--bgcolor2) !important;
+    outline: 1px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+tr.kampus-footer-row {
+    background-color: var(--bgcolor2) !important;
+    outline: 1px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+app-dashboard-legend {
+    background-color: var(--bgcolor2) !important;
+    outline: 1px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+kampus-status-indicator[data-status="answered"],
+a[data-status="answered"],
+kampus-status-indicator[data-status="unanswered"],
+a[data-status="unanswered"] {
+    background-color: var(--bgcolor1) !important;
+}
+
+kampus-modal {
+    border: 4px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.subchapters__content {
+    background-color: var(--bgcolor2) !important;
+    border: 3px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+span.kampus-btn {
+    background-color: var(--bgcolor1) !important;
+}
+
+div.chapter-view__background {
+    mask-image: none !important;
+}
+
+div.splash-summary,
+.mat-expansion-panel,
+div.splash-infobox {
+    border: 3px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.container__gap::before {
+    border-color: var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.flash-card__front {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3));
+}
+
+div.flash-cards__carousel::before,
+div.flash-cards__carousel::after {
+    background: none !important;
+}
+
+.mat-expansion-panel-header {
+    background-color: var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.subchapter-card__content {
+    border: 2px solid var(--accentcolor3) !important;
+}
+
+div.side-panel {
+    background-color: var(--bgcolor2) !important;
+}
+
+div.feed-item {
+    border-radius: 0px !important;
+}
+
+div.feed-item img {
+    border-radius: 0px !important;
+}
+
+div.header span.mat-ripple.kampus-btn.kampus-btn--primary.kampus-btn--default {
+    border: 3px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.archived-feed span {
+    background-color: var(--bgcolor1) !important;
+}
+
+html,
+body {
+    background-color: var(--bgcolor2) !important;
+}
+
+form.login{
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+    box-shadow: none !important;
+}
+
+kampus-tooltip,
+div.kampus-tooltip-panel::after {
+    background-color: var(--bgcolor1) !important;
+    border: none !important;
+}
+
+div.kampus-tooltip-panel::before {
+    background-color: transparent !important;
+}
+
+div.nonscorable-footnote,
+div.exercise-score {
+    background-color: var(--bgcolor3) !important;
+}
+
+div.header {
+    background-color: var(--bgcolor2) !important;
+    background-image: none !important;
+    border-bottom: var(--colour-theme, var(--accentcolor3)) solid 2px !important;
+}
+
+div.rich-text-editor,
+eb-cloze-edit textarea,
+div.readonly-text {
+    border: 8px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-radius: 0px !important;
+    outline: none !important;
+}
+
+div.readonly-text {
+    background-color: var(--bgcolor2) !important;
+}
+
+div.abitti-editor-container,
+eb-abitti-editor,
+div.abitti-container,
+app-math-editors,
+p.eb-paragraph {
+    outline: none !important;
+}
+
+label.assessment-answer {
+    background-color: var(--bgcolor3) !important;
+    border: 1px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-radius: 0px;
+}
+
+label.assessment-answer.selected {
+    border: 5px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+nav#method-navigation.header {
+    box-shadow: none !important;
+    border-right: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.header-toggle {
+    background-color: var(--bgcolor2) !important;
+    border-right: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-top: none !important;
+    border-bottom: none !important;
+}
+
+button#arrow-nav-previous span,
+button#arrow-nav-next span,
+button#referral-relations-button span,
+button#presentation-mode-button span,
+button.close-button-content span,
+button#student-view-correct-answer-button span,
+a.eb-hint,
+div.presentation-footer__actions__zoom button span,
+div.presentation-footer__show-actions,
+button#content-feed-back-to-top span,
+div.theory-content-card-toolbar button span,
+button.side-panel__close span,
+div.ql-toolbar button span {
+    background-color: var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+a.eb-hint span{
+    background-color: var(--textcolor1) !important;
+}
+
+div.math-editor {
+    border: 1px solid var(--colour-theme, var(--accentcolor3)) !important;
+    box-shadow: none !important;
+}
+
+textarea.math-editor-latex-field {
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-radius: 0px !important;
+}
+
+div.cdk-overlay-pane {
+    background-color: transparent !important;
+}
+
+div.eb-connection-item.list-items {
+    border: 1px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+.eb-connection-set-right div.eb-connection-item.list-items::before {
+    background-color: var(--bgcolor2) !important;
+    border: 1px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-left: 2px solid var(--bgcolor2) !important;
+    left: -1px !important;
+}
+
+.eb-connection-set-left div.eb-connection-item.list-items::before {
+    background-color: var(--bgcolor2) !important;
+    border: 1px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-left: 1px solid var(--bgcolor2) !important;
+}
+
+.eb-connection-set-left .eb-connection-item.list-items.eb-selected::before {
+    background-color: inherit !important;
+    border-left: 1px solid var(--bgcolor1) !important;
+}
+
+div.cover-image {
+    border: none !important;
+}
+
+eb-cloze-edit textarea:focus-visible {
+    border: 8px solid var(--colour-theme, var(--accentcolor3)) !important;
+    outline: none !important;
+}
+
+eb-popover {
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-radius: 6px !important;
+}
+
+eb-popover div.eb-arrow {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+div.sc-ksdwMQ.mtoBm,
+div.sc-eCIkhf.jSYpqs,
+div.sc-hBUSFb.emJKPk,
+div.sc-furwwf.kODLmO,
+div.sc-jrQAHW.izjqmJ::before {
+    background-color: var(--bgcolor2) !important;
+    border: none !important;
+    border-top: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.sc-kDTkih.VXiaA button img{
+    background-color: transparent !important;
+    border-color: transparent !important;
+    filter: invert(1) !important;
+}
+
+div.sc-fFejRA.fuQYdl {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+p.eb-paragraph img {
+    background-color: var(--textcolor2) !important;
+}
+
+div.sc-fFejRA.fuQYdl span {
+    background-color: var(--bgcolor1) !important;
+}
+
+div.sc-fotPOC.bvWHyY {
+    z-index: 105 !important;
+}
+
+div.sc-kDTkih.VXiaA button:hover {
+    background-color: var(--bgcolor1) !important;
+}
+
+eb-radio-button {
+    color: var(--bgcolor3) !important;
+    outline: none !important;
+    border: none !important;
+}
+
+span.eb-control {
+    border-color: var(--bgcolor3) !important;
+}
+
+th.eb-table-header-cell {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+td.eb-table-data-cell {
+    background-color: var(--bgcolor1) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+td.eb-table-data-cell img {
+    filter: invert(1) !important;
+    background-color: transparent !important;
+}
+
+p td.eb-table-data-cell img {
+    filter: none !important;
+    background-color: var(--textcolor2) !important;
+}
+
+eb-select span.eb-control {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+eb-select span.eb-control kampus-icon span svg path {
+    color: var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.mat-mdc-menu-content {
+    background-color: var(--bgcolor2) !important;
+    border-radius: 0px !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.presentation-footer__actions {
+    border-top: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+    box-shadow: none !important;
+}
+
+a.mat-ripple.content-item.content-item--interactive.ng-star-inserted {
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-radius: 0px !important;
+}
+
+mat-sidenav#dropdown-sidebar {
+    border-right: 3px solid var(--colour-theme, var(--accentcolor3)) !important;
+    outline-width: 0px !important;
+}
+
+mat-sidenav#dropdown-sidebar app-table-of-contents {
+    border-right: 3px solid var(--accentcolor3) !important;
+}
+
+mat-sidenav#dropdown-sidebar * {
+    box-shadow: var(--accentcolor3) !important;
+}
+
+div.model-answer {
+    border: 3px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-radius: 0px !important;
+}
+
+div.model-answer img {
+    filter: invert(1) !important;
+    background-color: transparent !important;
+}
+
+eb-connection-item {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-radius: 0px !important;
+}
+
+eb-connection-item:focus-visible {
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+    background-color: var(--bgcolor2) !important;
+}
+
+eb-connection-item.eb-selected {
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+    background-color: var(--bgcolor1) !important;
+    box-shadow: none !important;
+}
+
+eb-connection-item span.eb-handle {
+    box-shadow: none !important;
+    background-color: var(--bgcolor2) !important;
+}
+
+eb-connection-item.eb-selected span.eb-handle {
+    box-shadow: none !important;
+    background-color: var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.eb-connection-drop-zone {
+    border: none !important;
+}
+
+button.eb-image-wrapper.eb-zoom img.eb-picture-image {
+    border: none !important;
+}
+
+button.eb-connection-answer-action {
+    background-color: var(--bgcolor2) !important;
+    border: 6px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.eb-connection-option {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+span.eb-connection-count {
+    background-color: var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.eb-connection-option.eb-selected {
+    background-color: var(--bgcolor1) !important;
+}
+
+input {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-radius: 0px !important;
+}
+
+div.btn {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.blended-exercise-card,
+article.link-card,
+div.theory-content-card-assignment--closed {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.theory-content-card {
+    background-color: var(--bgcolor2) !important;
+    border: none !important;
+    border-top: 8px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-left: 4px dashed var(--colour-theme, var(--accentcolor3)) !important;
+    border-right: 4px dashed var(--colour-theme, var(--accentcolor3)) !important;
+    border-radius: 0px !important;
+}
+
+html.sivu-html svg * {
+    font-family: sans-serif !important;
+    background-color: var(--bgcolor1) !important;
+}
+
+html.sivu-html div#container {
+    background-color: transparent !important;
+}
+
+html.sivu-html [fill="#000000"] {
+    fill: var(--textcolor2) !important;
+}
+
+html.sivu-html.tehtavananto-lukittu #svg-tehtavananto,
+html.sivu-html.tehtavananto-lukittu div.svg-container {
+    background-color: var(--bgcolor2) !important;
+}
+
+html.sivu-html #svg-tehtavananto,
+html.sivu-html div.svg-container {
+    background-color: transparent !important;
+}
+
+html.sivu-html div#sivu-alapalkki div#painikkeet div.disabled {
+    background-color: var(--bgcolor1) !important;
+}
+
+html.sivu-html div#sivu-alapalkki {
+    background-color: var(--bgcolor2) !important;
+}
+
+div.control-bar__buttons::before {
+    background-color: var(--bgcolor3) !important;
+}
+
+#main-content > app-blended-subchapter-control-bar > cf-subchapter-side-panel::before {
+    background-color: transparent !important;
+}
+
+header.rs-dialog-grabbable,
+div#rs-dialog-contents,
+div#rs-dialog-main footer {
+    background-color: var(--bgcolor2) !important;
+    border: 3px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+header.rs-dialog-grabbable ul li,
+div#rs-dialog-main footer ul li {
+    background-color: var(--bgcolor2) !important;
+}
+
+::backdrop {
+    background-color: #000 !important;
+}
+
+.sync_word_highlighted {
+    background-color: var(--colour-theme-on-tint, var(--accentcolor2)) !important;
+}
+
+.sync_sent_highlighted {
+    background-color: var(--colour-theme-on-tint-strong, var(--accentcolor3)) !important;
+}
+
+div.select__trigger {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+kampus-option {
+    background-color: var(--bgcolor2) !important;
+}
+
+kampus-option.option--selected {
+    border: none !important;
+    background-color: var(--bgcolor1) !important;
+}
+
+div.cdk-overlay-pane,
+div.select-panel {
+    background-color: var(--bgcolor2) !important;
+}
+
+div.note-wrapper {
+    background-color: var(--bgcolor2) !important;
+    border: 4px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+div.highlight {
+    background-color: var(--bgcolor2) !important;
+}
+
+span.ql-picker-item,
+span.ql-picker-options {
+    background-color: var(--bgcolor2) !important;
+}
+
+mark.highlight {
+    background-color: var(--colour-theme-on-tint-strong, var(--accentcolor3)) !important;
+}
+
+div.slider-menu::before {
+    background-color: transparent !important;
+}
+
+/*hover rules-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+div.tools button:hover,
+div.toggle-components button:hover,
+li.breadcrumb:hover,
+div.header-toggle:hover,
+app-module-content-actions button span.mat-ripple.kampus-btn:hover,
+a.mat-ripple.content-item.content-item--interactive.ng-star-inserted:hover,
+div.sc-hBUSFb.emJKPk button:hover,
+div.feed-item:hover,
+div.side-panel li button:hover,
+div.subchapters__content a:hover,
+div.ql-toolbar button:hover,
+a#instructions-button:hover,
+button#user-info-menu-button:hover {
+    background-color: var(--bgcolor1) !important;
+}
+
+li.breadcrumb:last-child {
+    background-color: var(--bgcolor2) !important;
+}
+
+div.mat-mdc-menu-content div button.mat-mdc-menu-item.mat-focus-indicator:hover,
+div.mat-mdc-menu-content div button.mat-mdc-menu-item.mat-focus-indicator:focus-visible,
+div.mat-mdc-menu-content button.mat-mdc-menu-item.mat-focus-indicator:hover,
+div.mat-mdc-menu-content button.mat-mdc-menu-item.mat-focus-indicator:focus-visible {
+    background-color: var(--bgcolor1) !important;
+}
+
+button.eb-connection-answer-action:hover {
+    background-color: var(--bgcolor1) !important;
+}
+
+div.eb-connection-option:hover {
+    background-color: var(--bgcolor1) !important;
+}
+
+label.assessment-answer:hover {
+    background-color: var(--bgcolor2) !important;
+}
+
+button#arrow-nav-previous span:hover,
+button#arrow-nav-next span:hover,
+button#referral-relations-button span:hover,
+button#presentation-mode-button span:hover,
+button.close-button-content span:hover,
+button#student-view-correct-answer-button span:hover,
+a.eb-hint:hover,
+div.presentation-footer__actions__zoom button span:hover,
+button#content-feed-back-to-top span:hover,
+div.theory-content-card-toolbar button span:hover,
+button.side-panel__close span:hover {
+    background-color: color-mix(in srgb, var(--colour-theme, var(--accentcolor3)), white 10%) !important;
+}
+
+button#arrow-nav-previous span span,
+button#arrow-nav-next span span,
+button#referral-relations-button span span,
+button#presentation-mode-button span span,
+button#student-view-correct-answer-button span span,
+button.close-button-content span span,
+div.presentation-footer__actions__zoom button span span,
+button#content-feed-back-to-top span span,
+div.theory-content-card-toolbar button span span,
+button.side-panel__close span span {
+    background-color: inherit !important;
+}
+
+mat-button-toggle.mat-button-toggle-checked {
+    background-color: var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+mat-button-toggle {
+    background-color: var(--bgcolor1) !important;
+}
+
+kampus-message.nothing-here {
+    background-color: var(--bgcolor2) !important;
+    border: 3px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+header.rs-dialog-grabbable ul li span:hover,
+div#rs-dialog-main footer ul li span:hover {
+    background-color: var(--bgcolor1) !important;
+}
+
+div.readspeaker-buttons button:hover {
+    background-color: var(--bgcolor1) !important;
+}
+
+div.readspeaker-buttons button.rsbtn_closer:hover {
+    background-color: var(--accentcolor2) !important;
+}
+
+/*states' rules-------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+*:focus-visible {
+    outline: none !important;
+    border-radius: 0px !important;
+    border-right: none !important;
+    border-top: none !important;
+    border-left: none !important;
+}
+
+div.side-panel li button.subchapter-toc__row--active {
+    background-color: var(--bgcolor1) !important;
+    box-shadow: var(--colour-theme, var(--accentcolor3)) 4px 0px 0px 0px inset !important;
+}
+
+button:active {
+    background-color: var(--bgcolor3) !important;
+}
+
+button:active span {
+    background-color: inherit !important;
+}
+
+app-module-content-title.has-border:focus-visible {
+    box-shadow: none !important;
+    border-top: 3px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-radius: 0px !important;
+}
+
+div.eb-connection-item.list-items:focus-visible {
+    outline-offset: 0px !important;
+    box-shadow: none !important;
+    border-radius: 16px !important;
+}
+
+div.eb-connection-item.list-items.eb-selected {
+    background-color: var(--bgcolor1) !important;
+}
+
+button#content-feed-back-to-top:focus-visible {
+    background-color: var(--bgcolor2) !important;
+}
+
+p.eb-paragraph.eb-introduction img,
+p.eb-paragraph.eb-instruction img {
+    background-image: none !important;
+    background-color: transparent !important;
+}
+
+button.eb-connection-selection-list-action {
+    background-color: var(--bgcolor2) !important;
+    outline: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+button.eb-connection-option-action {
+    background-color: transparent !important;
+}
+
+input:active,
+input:focus-visible {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+    box-shadow: none !important;
+}
+
+.toc-tree__node--selected > div,
+.toc-tree__node--selected > a,
+cdk-nested-tree-node *:has(> a > span):hover {
+    background-color: var(--bgcolor1) !important;
+}
+
+/*text colors-----------------------------------------------------------------------------------------------------------------------------------------------*/
+* {
+    color: var(--textcolor1) !important;
+}
+
+a {
+    color: var(--accentcolor1) !important;
+}
+
+span {
+    color: var(--textcolor2) !important;
+}
+
+div.page-header h1 {
+    color: var(--textcolor1) !important;
+}
+
+app-method-group-name div.method-or-group-title-container div.method-or-group-title {
+    color: var(--textcolor1) !important;
+}
+
+span.chip time.due-date__numeric,
+div.assignment-card__meta,
+div.assignment-card__meta span,
+label.assessment-answer svg path,
+div.date-label--orange time.due-date__numeric,
+div.date-label--orange svg {
+    color: var(--bgcolor3) !important;
+}
+
+div.date-label--gray time.due-date__numeric {
+    color: var(--textcolor2) !important;
+}
+
+div.date-label--gray {
+    background-color: rgb(50 51 54) !important;
+}
+
+img.equation {
+    background-color: transparent !important;
+    border-color: transparent !important;
+    filter: invert(1) !important;
+}
+
+div.rich-text-editor {
+    color: var(--textcolor1) !important;
+}
+
+g,
+use {
+    color: var(--textcolor2) !important;
+}
+
+app-module-content-title {
+    border-top: 3px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-radius: 0px !important;
+}
+
+span.chip span.chip__text {
+    color: var(--bgcolor3) !important;
+}
+
+/*scroll bar---------------------------------------------------------------------------------------------------------------------------------------------*/
+::-webkit-scrollbar {
+    width: 14px !important;
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--bgcolor3) !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--bgcolor3) !important;
+    border: 3px solid var(--colour-theme, var(--accentcolor3)) !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--bgcolor2) !important;
+}
+
+::-webkit-scrollbar-button {
+    width: 0 !important;
+    height: 0 !important;
+}
+
+/*misc-----------------------------------------------------------------------------------------------------------------------------------------------------------------*/
