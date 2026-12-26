@@ -631,6 +631,10 @@ div.slider-menu::before {
     background-color: transparent !important;
 }
 
+button.filters__publisherFeed__button span {
+    background-color: var(--bgcolor2) !important;
+}
+
 /*hover rules-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 div.tools button:hover,
 div.toggle-components button:hover,
@@ -694,7 +698,8 @@ button.close-button-content span span,
 div.presentation-footer__actions__zoom button span span,
 button#content-feed-back-to-top span span,
 div.theory-content-card-toolbar button span span,
-button.side-panel__close span span {
+button.side-panel__close span span,
+button.filters__publisherFeed__button span span {
     background-color: inherit !important;
 }
 
