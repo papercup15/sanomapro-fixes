@@ -294,7 +294,6 @@ button.flash-cards__pagination__button--number.flash-cards__pagination__button--
     background-color: var(--colour-theme, var(--accentcolor3)) !important;
 }
 
-
 a.eb-hint span{
     background-color: var(--textcolor1) !important;
 }
@@ -549,6 +548,12 @@ div.theory-content-card {
     border-radius: 0px !important;
 }
 
+div.theory-content-card--collapsed {
+    background-color: var(--bgcolor2) !important;
+    border: 2px solid var(--colour-theme, var(--accentcolor3)) !important;
+    border-radius: 8px !important;
+}
+
 html.sivu-html svg * {
     font-family: sans-serif !important;
     background-color: var(--bgcolor1) !important;
@@ -582,6 +587,7 @@ html.sivu-html div#sivu-alapalkki {
 
 div.control-bar__buttons::before {
     background-color: var(--bgcolor3) !important;
+    box-shadow: 1px 2px 12px #0000003f !important;
 }
 
 #main-content > app-blended-subchapter-control-bar > cf-subchapter-side-panel::before {
@@ -692,8 +698,15 @@ div.ql-toolbar button:hover,
 a#instructions-button:hover,
 button#user-info-menu-button:hover,
 button.filters-toggle span:hover,
-button.flash-card__flip-button > span:hover {
+button.flash-card__flip-button > span:hover,
+div.blended-exercise-card:hover,
+article.link-card:hover,
+div.theory-content-card--collapsed:hover {
     background-color: var(--bgcolor1) !important;
+}
+
+div.theory-content-card-assignment {
+    background-color: inherit !important;
 }
 
 li.breadcrumb:last-child {
