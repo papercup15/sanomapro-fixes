@@ -87,7 +87,9 @@ div.readspeaker-buttons,
 div.select,
 div.sticky-header,
 app-content-feed-container,
-kampus-widget {
+kampus-widget,
+div.main-container-normal-page,
+div.error-container div.logo {
     background-color: var(--bgcolor2) !important;
 }
 
