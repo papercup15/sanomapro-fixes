@@ -218,8 +218,8 @@ div.exercise-score {
     background-color: var(--bgcolor3) !important;
 }
 
-div.header {
-    background-color: var(--bgcolor2) !important;
+app-my-page-top-header > div.header {
+    background-color: var(--accentcolor3) !important;
     background-image: none !important;
     border-bottom: var(--colour-theme, var(--accentcolor3)) solid 2px !important;
 }
